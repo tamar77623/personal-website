@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tamar Hathiam - Personal Website</title>
+  <style>
+    body {
+      background-color: #222;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      text-align: center;
+    }
+    header {
+      padding: 20px 0;
+      background-color: #111;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+    header p {
+      margin: 5px 0 15px 0;
+      font-size: 18px;
+      color: #aaa;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+      background-color: #333;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 15px;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+    nav ul li a:hover {
+      background-color: #00f7ff;
+      color: #222;
+      border-radius: 5px;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    section {
+      background-color: #333;
+      border-radius: 10px;
+      padding: 40px 30px 30px 30px;
+      margin-bottom: 60px;
+      position: relative;
+      overflow: visible;
+      box-shadow: 0 0 10px rgba(0,0,0,0.7);
+      display: none; /* اخفي الأقسام بشكل افتراضي */
+      text-align: center;
+    }
+    .section-title-wrapper {
+      position: absolute;
+      top: -30px;
+      left: 30px;
+      background-color: #222;
+      padding: 8px 20px;
+      border-radius: 8px;
+      z-index: 10;
+      display: inline-block;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00f7ff;
+      box-shadow: 0 0 8px #00f7ff88;
+    }
+    #my-projects .projects-images img {
+      width: 150px;
+      height: 110px;
+      object-fit: cover;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    #my-projects .projects-images img:hover {
+      transform: scale(1.1);
+    }
+    #my-projects .projects-description {
+      margin-top: 20px;
+      max-width: 700px;
+      color: #00f7ff;
+      font-size: 18px;
+      line-height: 1.5;
+      text-align: center;
+    }
+    #contact p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    input, button {
+      width: 100%;
+      max-width: 400px;
+      display: block;
+      margin: 10px auto;
+      font-size: 16px;
+      padding: 8px;
+      box-sizing: border-box;
+      background-color: #111;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      text-align: left;
+    }
+    button {
+      cursor: pointer;
+      text-align: center;
+    }
+    #service-request input:focus, #service-request button:focus {
+      outline: 2px solid #00f7ff;
+    }
+    .error-message {
+      color: red;
+      font-size: 14px;
+      margin-top: -10px;
+      margin-bottom: 10px;
+      display: block;
+      text-align: center;
+    }
+    #message {
+      font-size: 16px;
+      margin-top: 10px;
+      min-height: 24px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tamar Hathiam</h1>
+  <p>I am a programmer and website designer using HTML, CSS, and JavaScript</p>
+  <nav>
+    <ul>
+      <li><a href="#about-me">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#my-projects">My Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#service-request">Service Request</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section id="about-me">
+    <div class="section-title-wrapper">About Me</div>
+    <div class="content">
+      <p>
+        I'm a professional programmer and code designer with hands-on experience in developing a wide range of interactive projects, including games like XO and other creative applications.
+        I specialize in writing clean, well-structured code and designing intuitive, user-friendly interfaces. I'm committed to delivering high-quality, customized solutions tailored to each project.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-title-wrapper">Skills</div>
+    <div class="content">
+      <p>
+        I have extensive experience in front-end development, specializing in responsive web design and crafting dynamic, interactive user interfaces. I also leverage Git and GitHub for version control and collaboration.
+      </p>
+    </div>
+  </section>
+
+  <section id="my-projects">
+    <div class="section-title-wrapper">My Projects</div>
+    <div class="content">
+      <div class="projects-images">
+        <img src="1.png" alt="Project 1" />
+        <img src="2.png" alt="Project 2" />
+        <img src="3.png" alt="Project 3" />
+        <img src="4.png" alt="Project 4" />
+      </div>
+      <div class="projects-description">
+        <p>
+          These include web games, websites, and interactive UI designs using modern web technologies.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-title-wrapper">Contact</div>
+    <div class="content">
+      <p>I'm open to freelance work or collaborations.</p>
+      <p>
+        Email: jccyivikcci@gmail.com<br />
+        GitHub: github.com/yourusername<br />
+        Fiverr: fiverr.com/yourprofile
+      </p>
+    </div>
+  </section>
+
+  <section id="service-request">
+    <div class="section-title-wrapper">Service Request</div>
+    <div class="content">
+      <p>Please fill in the form below to request a service.</p>
+      <p class="form-note">All fields are required to process your request correctly.</p>
+
+      <form id="serviceForm" action="https://formspree.io/f/xkgzwblw" method="POST">
+        <p>Complete the form to submit your application.</p>
+        <input type="text" id="username" name="username" placeholder="Your Name" required />
+        <input type="text" id="phone" name="phone" placeholder="Phone Number" required />
+        <input type="text" id="serviceType" name="serviceType" placeholder="Type of Service" required />
+        <button type="submit">Send Request</button>
+      </form>
+      <div id="message"></div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const navLinks = document.querySelectorAll('nav ul li a');
+  const sections = document.querySelectorAll('main section');
+
+  // عرض القسم الأول تلقائياً عند تحميل الصفحة
+  window.addEventListener('DOMContentLoaded', () => {
+    sections.forEach((section, index) => {
+      section.style.display = (index === 0 || index === 1 || index === 2 || index === 3 || index === 4) ? 'block' : 'none';
+    });
+  });
+
+  // التنقل بين الأقسام وإظهار القسم المختار فقط
+  navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const targetId = link.getAttribute('href').substring(1);
+      sections.forEach(section => {
+        section.style.display = (section.id === targetId) ? 'block' : 'none';
+      });
+    });
+  });
+
+  // نموذج الخدمة: التحقق من الحقول وإرسال رسالة النجاح (لأن Formspree يتولى الإرسال)
+  document.getElementById("serviceForm").addEventListener("submit", function(e) {
+    const name = document.getElementById("username").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("serviceType").value.trim();
+    const messageDiv = document.getElementById("message");
+
+    // التحقق من الحقول
+    if (!name) {
+      e.preventDefault();
+      messageDiv.style.color = "red";
+      messageDiv.textContent = "Please enter your name.";
+      return;
+    }
+
+    const phonePattern = /^[0-9]{6,15}$/;
+    if (!phonePattern.test(phone)) {
+      e.preventDefault();
+      messageDiv.style.color = "red";
+      messageDiv.textContent = "Please enter a valid phone number (digits only, 6-15 digits).";
+      return;
+    }
+
+    if (!service) {
+      e.preventDefault();
+      messageDiv.style.color = "red";
+      messageDiv.textContent = "Please specify the type of service.";
+      return;
+    }
+
+    // إذا كل شيء صحيح، تظهر رسالة النجاح (سيتم إرسال البيانات عبر Formspree)
+    messageDiv.style.color = "#00ff88";
+    messageDiv.textContent = "Your request has been submitted successfully!";
+  });
+</script>
+
+</body>
+</html>
